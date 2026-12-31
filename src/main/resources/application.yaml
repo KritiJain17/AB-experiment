@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: abtool
+  database:
+    url: jdbc:postgresql://localhost:5432/abtool
+    username: postgres
+    password: 17122000
+  jpa:
+      hibernate:
+        ddl-auto: update
